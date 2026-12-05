@@ -5,6 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&pause=900&color=00D9FF&center=true&vCenter=true&width=720&height=50&lines=%3E+Computer+Science+Student;%3E+JavaScript+%E2%80%A2+React;%3E+Exploring+Full+Stack%2C+Cyber+Security+and+AI" alt="Typing intro" />
 
 <br/>
+Full-Stack Developer turning code into products. I build web apps and I'm open to internships and junior developer roles.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/ferdous-ali-0a5a6831a/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:ferdousali53@gmail.com)
@@ -16,11 +17,14 @@
 
 ```js
 const ferdous = {
-  role:      "Computer Science Student",
-  studying:  "BS Computer Science, UET Peshawar (3rd semester)",
-  building:  ["JavaScript", "React", "HTML", "CSS"],
-  exploring: ["Full Stack", "Cyber Security", "AI"],
-  loop:      () => ["learn", "build", "break", "fix"],
+  role:      "Full-Stack Developer",
+  location:  "Peshawar, Pakistan",
+  studying:  "BS Computer Science, UET Peshawar",
+  frontend:  ["HTML", "CSS", "JavaScript", "React"],
+  backend:   ["Node.js", "Express"],
+  database:  ["MongoDB" , "nosql"],
+  exploring: [ "AI"],
+  openTo:    ["Internships", "Junior Developer roles"],
 };
 ```
 
