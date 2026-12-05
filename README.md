@@ -43,9 +43,8 @@ const ferdous = {
 ## GitHub Stats
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ferdousali12&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=6E56CF&text_color=c9d1d9" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ferdousali12&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=c9d1d9" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ferdousali12&theme=github_dark" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ferdousali12&theme=github_dark" alt="Top languages" />
 <br/>
 <img src="https://streak-stats.demolab.com/?user=ferdousali12&hide_border=true&background=0D1117&ring=00D9FF&fire=6E56CF&currStreakLabel=00D9FF&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="Contribution streak" />
 <br/>
